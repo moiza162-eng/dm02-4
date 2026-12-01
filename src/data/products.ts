@@ -1,8 +1,8 @@
 import { Product, Size } from '../types';
 
 export const BRAND_LOGOS = {
-  darkCherryTransparent: '/assets/aistudio/Motto-dark-cherry-transparent_98cd3774.png',
-  original: '/assets/aistudio/Motto-original_fd4c7ad1.png',
+  darkCherryTransparent: './assets/aistudio/Motto-dark-cherry-transparent_98cd3774.png',
+  original: './assets/aistudio/Motto-original_fd4c7ad1.png',
 };
 
 export const SIZES: Size[] = ['XS', 'S', 'M', 'L', 'XL'];
@@ -33,7 +33,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Ecru / Dark Cherry',
     category: 'Icebreakers',
     price: 38,
-    image: '/assets/aistudio/01-Spare-Seat_f613e42a.png',
+    image: './assets/aistudio/01-Spare-Seat_f613e42a.png',
     description:
       'Made for crowded café tables, corner booths, and busy platforms. Minimal Motto chest mark on the front; bold serif invitation across the back.',
     featured: true,
@@ -47,7 +47,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Washed Charcoal / Oat',
     category: 'Icebreakers',
     price: 38,
-    image: '/assets/aistudio/02-Hot-Take_250a87ff.png',
+    image: './assets/aistudio/02-Hot-Take_250a87ff.png',
     description:
       'Skip the small talk and go straight to strong opinions on cereal, cinema snacks, or roundabouts. Vintage pigment-washed charcoal cotton with crisp oat print.',
     featured: true,
@@ -61,7 +61,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Cream / Ink Navy',
     category: 'Music & Night',
     price: 38,
-    image: '/assets/aistudio/03-Next-Song_e5af282a.png',
+    image: './assets/aistudio/03-Next-Song_e5af282a.png',
     description:
       'Framed inside a classic jukebox selector grid from A1 to K10. Built for house parties, long drives, and finding out who deserves aux privileges.',
     featured: true,
@@ -75,7 +75,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Warm Sand / Espresso',
     category: 'Transit & Travel',
     price: 38,
-    image: '/assets/aistudio/04-Wrong-Turn_ce75dcb3.png',
+    image: './assets/aistudio/04-Wrong-Turn_ce75dcb3.png',
     description:
       'Illustrated campervan winding through mountain pines in rich espresso ink on warm sand jersey. For unplanned stops and better routes home.',
     featured: false,
@@ -89,7 +89,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Espresso / Oat',
     category: 'Café & Food',
     price: 38,
-    image: '/assets/aistudio/05-Coffee-Order_0e74adec.png',
+    image: './assets/aistudio/05-Coffee-Order_0e74adec.png',
     description:
       'Etched steaming espresso cup above an easy morning challenge. Deep roasted brown cotton with soft cream typography.',
     featured: true,
@@ -103,7 +103,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Off-White / Dark Cherry',
     category: 'Icebreakers',
     price: 38,
-    image: '/assets/aistudio/06-Plot-Twist_66ed7d7a.png',
+    image: './assets/aistudio/06-Plot-Twist_66ed7d7a.png',
     description:
       'Oversized editorial serif back print in Motto signature dark cherry on unbleached off-white cotton. Everyone has at least one good story.',
     featured: false,
@@ -117,7 +117,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Tomato Red / Cream',
     category: 'Café & Food',
     price: 38,
-    image: '/assets/aistudio/07-Local-Knowledge_16c90a25.png',
+    image: './assets/aistudio/07-Local-Knowledge_16c90a25.png',
     description:
       'Hand-drawn pasta fork illustration tucked beside bold serif type. Skip the tourist trap and ask the person standing ahead of you in the queue.',
     featured: true,
@@ -131,7 +131,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Washed Black / Parchment',
     category: 'Music & Night',
     price: 38,
-    image: '/assets/aistudio/08-First-Gig_863d4e77.png',
+    image: './assets/aistudio/08-First-Gig_863d4e77.png',
     description:
       'Torn paper concert stub back graphic with perforated barcode edge on pigment-dyed washed black cotton. Instant common ground before the support act.',
     featured: false,
@@ -145,7 +145,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Slate Navy / Sand & Rust',
     category: 'Transit & Travel',
     price: 38,
-    image: '/assets/aistudio/09-Scenic-Route_afba5327.png',
+    image: './assets/aistudio/09-Scenic-Route_afba5327.png',
     description:
       'Two-tone woodcut-style coastal wave and alpine peak beneath a rust sun on faded slate navy. Settles weekend travel debates before you pack.',
     featured: false,
@@ -159,7 +159,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Butter Yellow / Dark Cherry',
     category: 'Café & Food',
     price: 38,
-    image: '/assets/aistudio/10-The-Usual_e27a587b.png',
+    image: './assets/aistudio/10-The-Usual_e27a587b.png',
     description:
       'Sunny butter-yellow heavyweight cotton paired with deep cherry lettering. Made for Friday evenings, pub gardens, and first rounds.',
     featured: false,
@@ -173,7 +173,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Oat Cream / Forest Green',
     category: 'Icebreakers',
     price: 38,
-    image: '/assets/aistudio/11-Pet-Person_7c056a17.png',
+    image: './assets/aistudio/11-Pet-Person_7c056a17.png',
     description:
       'Detailed line engraving of a scruffy terrier below forest-green serif lettering. Guaranteed to unlock someone’s camera roll in under three seconds.',
     featured: true,
@@ -187,7 +187,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Washed Slate / Black',
     category: 'Transit & Travel',
     price: 38,
-    image: '/assets/aistudio/12-One-More-Stop_69c95ad3.png',
+    image: './assets/aistudio/12-One-More-Stop_69c95ad3.png',
     description:
       'Minimalist transit line connectors framing a sixty-second prompt on vintage-washed slate grey. Designed for tube rides and late evening platforms.',
     featured: false,
@@ -201,7 +201,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Washed Plum / Cream',
     category: 'Music & Night',
     price: 38,
-    image: '/assets/aistudio/13-Karaoke_cd13a224.png',
+    image: './assets/aistudio/13-Karaoke_cd13a224.png',
     description:
       'Twin vintage microphones with tangled cords on stone-washed aubergine plum cotton. Best worn when you already know the chorus by heart.',
     featured: false,
@@ -215,7 +215,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Oat Stone / Navy',
     category: 'Transit & Travel',
     price: 38,
-    image: '/assets/aistudio/14-The-Detour_ec230a4c.png',
+    image: './assets/aistudio/14-The-Detour_ec230a4c.png',
     description:
       'Dashed ink trail winding around navy typography toward a hand-drawn star. A quiet prompt for bookshops, coastal paths, and hidden bakeries.',
     featured: false,
@@ -229,7 +229,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Cobalt Blue / Butter Yellow',
     category: 'Café & Food',
     price: 38,
-    image: '/assets/aistudio/15-Snack-Swap_e276d70b.png',
+    image: './assets/aistudio/15-Snack-Swap_e276d70b.png',
     description:
       'Illustrated spilling crisp packet in bright butter-yellow ink across saturated cobalt jersey. Essential diplomacy for picnics and train journeys.',
     featured: false,
@@ -243,7 +243,7 @@ export const PRODUCTS: Product[] = [
     colourway: 'Washed Black / Soft Pink',
     category: 'Icebreakers',
     price: 38,
-    image: '/assets/aistudio/16-First-Move_f1d70f4b.png',
+    image: './assets/aistudio/16-First-Move_f1d70f4b.png',
     description:
       'Melting ice cube illustration below pale rose lettering on washed charcoal-black cotton. Does the hard part before you even turn around.',
     featured: false,
