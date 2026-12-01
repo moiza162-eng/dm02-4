@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-GB">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motto — You were saying?</title>
+  
+  
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <script src="assets/icons.js"></script>
+  <link rel="stylesheet" href="assets/store.css">
+  
+  
+  
+ </head>
+ <body>
+  <header class="site-header canva-header">
+   <div class="wrap header-inner">
+    <a href="#home" class="brand canva-link" data-route="home" aria-label="Motto home"><strong>Motto</strong><small>You were saying?</small></a>
+    <nav class="desktop-nav canva-menu" aria-label="Main navigation">
+     <a href="#home" data-route="home">Home</a><a href="#shop" data-route="shop">Shop</a><a href="#about" data-route="about">About Us</a><a href="#contact" data-route="contact">Contact Us</a><a href="#policies" data-route="policies">Policies</a>
+    </nav>
+    <div class="header-tools">
+     <label class="search-box canva-input" for="header-search"><i data-lucide="search"></i><input id="header-search" type="search" placeholder="Search" aria-label="Search products"></label> <button id="cart-open" class="icon-btn canva-button" type="button" aria-label="Open cart"><i data-lucide="shopping-bag"></i><span id="cart-badge" class="badge">0</span></button> <button id="menu-toggle" class="icon-btn menu-btn canva-button" type="button" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </div>
+   </div>
+   <nav id="mobile-nav" class="mobile-nav canva-menu" aria-label="Mobile navigation">
+    <a href="#home" data-route="home">Home</a><a href="#shop" data-route="shop">Shop</a><a href="#about" data-route="about">About Us</a><a href="#contact" data-route="contact">Contact Us</a><a href="#policies" data-route="policies">Policies</a>
+   </nav>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer class="site-footer canva-footer">
+   <div class="wrap">
+    <div class="footer-grid">
+     <div>
+      <div class="footer-logo">Motto</div>
+      <p>You were saying?</p>
+     </div>
+     <nav class="footer-links canva-menu" aria-label="Footer navigation">
+      <a href="#shop" data-route="shop">Shop</a><a href="#about" data-route="about">About</a><a href="#contact" data-route="contact">Contact</a><a href="#policies" data-route="policies">Policies</a><button id="cookie-settings" type="button" class="canva-button">Cookie settings</button>
+     </nav>
+    </div>
+    <div class="footer-bottom">© Motto · A fictional UK apparel brand · Demo website only. No orders or checkout.</div>
+   </div>
+  </footer>
+  <div id="cart-overlay" class="overlay" aria-hidden="true"></div>
+  <aside id="cart-drawer" class="cart-drawer canva-sidebar" role="dialog" aria-modal="true" aria-label="Shopping cart" aria-hidden="true">
+   <div class="drawer-head">
+    <h2>Your bag</h2>
+    <button id="cart-close" class="icon-btn canva-button" aria-label="Close cart" type="button"><i data-lucide="x"></i></button>
+   </div>
+   <div id="cart-items" class="cart-items"></div>
+   <div class="cart-total">
+    <span>Subtotal</span><span id="cart-subtotal">£0</span>
+   </div>
+   <p class="notice">Demo only — checkout is not available. No orders or payment details are collected.</p>
+  </aside>
+  <section id="cookie-box" class="cookie-box canva-banner" role="dialog" aria-label="Cookie preferences">
+   <h2>Cookie preferences</h2>
+   <p>This demo does not run analytics or tracking. Optional cookies are off by default; these controls only change the visible preference for this preview. Nothing is sent or stored.</p>
+   <p id="cookie-state" class="status">Optional cookies: off</p>
+   <div class="cookie-actions">
+    <button id="cookies-reject" class="btn canva-button" type="button">Reject optional cookies</button><button id="cookies-accept" class="btn canva-button" type="button">Accept optional cookies</button>
+   </div>
+  </section>
+  <script src="assets/store.js"></script>
+ </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Motto — You were saying?",
+  "description": "Motto UK apparel storefront featuring 16 heavyweight conversation-starter graphic tees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
